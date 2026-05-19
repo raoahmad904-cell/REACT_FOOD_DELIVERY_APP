@@ -1,4 +1,4 @@
-# Food Delivery App
+# Food Delivery Website
 
 ![Tomato Repo Cover](https://github.com/user-attachments/assets/402b27dd-ae86-4bb5-94df-afdcb96660ec)
 
